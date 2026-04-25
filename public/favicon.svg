@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background pill -->
+  <rect width="64" height="64" rx="14" fill="#4F46E5"/>
+  <!-- Q letterform -->
+  <text
+    x="32"
+    y="46"
+    font-family="'Inter', 'Helvetica Neue', Arial, sans-serif"
+    font-size="42"
+    font-weight="800"
+    fill="white"
+    text-anchor="middle"
+    letter-spacing="-2"
+  >Q</text>
+  <!-- Tail accent on Q -->
+  <line x1="38" y1="42" x2="46" y2="52" stroke="white" stroke-width="4" stroke-linecap="round"/>
+</svg>
